@@ -88,21 +88,6 @@ Participação em projetos colaborativos e manutenção de projetos publicados n
 
 Participação em atividades e projetos voltados para robótica, tecnologia e resolução de problemas em equipe.
 
----
-
-## Estatísticas GitHub
-
-<div align="center">
-
-<a href="https://github.com/Matheusromero">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Matheusromero&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheusromero&layout=compact&langs_count=7&theme=github_dark"/>
-
-</div>
 
 ---
 
