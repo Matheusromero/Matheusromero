@@ -1,25 +1,28 @@
-<h1 align="center">Olá 👋, eu sou Matheus Romero</h1>
+<h1 align="center">Matheus Romero</h1>
 
 <p align="center">
-🎓 Estudante de TI no ENIAC <br>
-💻 Desenvolvedor Backend e Automação <br>
-🚀 Apaixonado por tecnologia, IA e desenvolvimento web
+Estudante de Tecnologia da Informação | Desenvolvimento Backend | Automação
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-- 🎓 Ensino Médio Integrado ao Técnico em TI — ENIAC
-- 📍 Guarulhos/SP — Brasil
-- 🧠 Estudando Python, Flask, Automação e Desenvolvimento Web
-- 🤖 Participante do Torneio Brasil de Robótica (TBR)
-- 📚 Inglês Intermediário (B1)
-- 🎯 Buscando oportunidade de Estágio/Jovem Aprendiz em TI
+Estudante do Ensino Médio Integrado ao Técnico em TI no ENIAC, com experiência prática em desenvolvimento web, automação e projetos utilizando Python.
+
+Tenho interesse nas áreas de:
+
+- Desenvolvimento Backend
+- Automação de Processos
+- Inteligência Artificial
+- Desenvolvimento Web
+- Dados e Tecnologia
+
+Atualmente desenvolvendo projetos próprios voltados para automação e aplicações web.
 
 ---
 
-## 🚀 Tecnologias que utilizo
+## Tecnologias
 
 <div style="display: inline_block"><br>
 
@@ -45,40 +48,66 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg
 
 ---
 
-## 📌 Projetos em destaque
+## Projetos
 
-### 🏫 Automação Escolar
-Projeto de automação desenvolvido para otimizar processos em site escolar utilizando:
+### Automação Escolar
+
+Projeto desenvolvido utilizando Python, Selenium e PyAutoGUI para automatizar processos em plataforma escolar.
+
+Tecnologias utilizadas:
 
 - Python
 - Selenium
 - PyAutoGUI
-
-🔧 Objetivo: automatizar tarefas repetitivas e melhorar produtividade.
+- HTML/CSS
 
 ---
 
-## 📊 Estatísticas GitHub
+## Formação
+
+**ENIAC — Ensino Médio Integrado ao Técnico em TI**  
+2º Ano — Em andamento
+
+---
+
+## Experiência Acadêmica
+
+### Estágio Acadêmico — ENIAC
+
+Desenvolvimento de aplicações web utilizando Flask, HTML e CSS.
+
+Criação de automações utilizando Selenium e Python.
+
+Participação em projetos colaborativos e manutenção de projetos publicados no GitHub.
+
+---
+
+## Participações
+
+### Torneio Brasil de Robótica (TBR)
+
+Participação em atividades e projetos voltados para robótica, tecnologia e resolução de problemas em equipe.
+
+---
+
+## Estatísticas GitHub
 
 <div align="center">
 
 <a href="https://github.com/Matheusromero">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Matheusromero&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheusromero&layout=compact&langs_count=7&theme=tokyonight"/>
+<img height="180em"
+src="https://github-readme-stats.vercel.app/api?username=Matheusromero&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
+
+<img height="180em"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheusromero&layout=compact&langs_count=7&theme=github_dark"/>
 
 </div>
 
 ---
 
-## 📫 Contato
+## Contato
 
-📧 Email: Matheus.rromero10@gmail.com
+Email: Matheus.rromero10@gmail.com
 
-💼 GitHub: https://github.com/Matheusromero
-
----
-
-<p align="center">
-✨ Sempre aprendendo e desenvolvendo novos projetos ✨
-</p>
+GitHub: https://github.com/Matheusromero
